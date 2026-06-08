@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# Environments
+.conda/
+venv/
+env/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+log/
+*.log
+runs/
+wandb/
+tensorboard/
+
+# Data
+data/
+dataset/
+datasets/
+SHA/
+SHB/
+QNRF/
+NWPU/
+ShanghaiTech/
+UCF-QNRF/
+NWPU-Crowd/
+
+# Checkpoints / weights
+checkpoints/
+checkpoint/
+weights/
+pretrained/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npy
+*.npz
+
+# Results
+results/
+outputs/
+output/
+save/
+saved_models/
+exp/
+experiments/
+
+# System
+.DS_Store
+Thumbs.db
